@@ -37,4 +37,13 @@
 
 <p align="center">
   <a href="mailto:alireza.jamshidi.de@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact
+    <img src="https://img.shields.io/badge/Email-alireza.jamshidi.de%40gmail.com-red?style=flat&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/AlirezaJamshididashtaki">
+    <img src="https://img.shields.io/badge/GitHub-My_Profile-181717?style=flat&logo=github" />
+  </a>
+</p>
+
+<br />
+
+⭐️ Thanks for visiting my profile!
