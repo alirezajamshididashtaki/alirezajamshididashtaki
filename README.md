@@ -1,37 +1,49 @@
-# Hi, I'm Alireza Jamshididashtaki 👋
+&#x20;\<h2>Hi There! I'm Alireza Jamshididashtaki 👋\</h2>
 
-### Junior Front-End Developer
+\<h3>👨‍💻 \&nbsp; About Me\</h3>
 
-I'm a Junior Front-End Developer passionate about building responsive and user-friendly web interfaces.
+💻   Junior Front-End Developer
 
-I enjoy turning ideas into clean, functional, and visually appealing websites. I'm continuously learning and improving my skills to become a better developer.
+🌱   Currently improving my JavaScript skills
 
----
+🎨   Passionate about building responsive and user-friendly web interfaces
 
-### 🛠️ Tech Stack
+🚀   Always learning and exploring new technologies
 
-- **Languages:** HTML5, CSS3, JavaScript
-- **Styling:** Tailwind CSS
-- **Tools:** Git, GitHub
+🎯   Working towards becoming a professional Front-End Developer
 
-### 🌱 Currently Learning
+\<h2>🔧 \&nbsp; Tech Stack\</h2>
 
-- Improving my JavaScript skills
+🌐   **Front-End Development**
+
+
+
+\
+
+
+⚙️   **Tools & Technologies**
+
+
+\
+
+
+\<h2>🌱 \&nbsp; Currently Learning\</h2>
+
+- Improving JavaScript fundamentals
+- Responsive Web Design
 - Modern Front-End Development
-- React.js (Future Goal)
 
-### 🎯 Goals
+\<h2>📊 \&nbsp; GitHub Stats\</h2>
 
-- Build real-world web projects
-- Write clean and maintainable code
-- Improve my problem-solving skills
-- Become a professional Front-End Developer
+\<a href="[https://github.com/AlirezaJamshididashtaki](https://github.com/AlirezaJamshididashtaki)">
+&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=AlirezaJamshididashtaki&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=AlirezaJamshididashtaki\&show_icons=true\&theme=radical\&hide_border=true)" />
+&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AlirezaJamshididashtaki&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=AlirezaJamshididashtaki\&layout=compact\&theme=radical\&hide_border=true)" />
+\</a>
 
-### 📫 Connect With Me
+\<h2>📫 \&nbsp; Connect With Me\</h2>
 
-- GitHub: [@AlirezaJamshididashtaki](https://github.com/AlirezaJamshididashtaki)
-- Email: [alireza.jamshidi.de@gmail.com](mailto:alireza.jamshidi.de@gmail.com)
+\<p align="center">   \<a href="mailto\:alireza.jamshidi.de\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-alireza.jamshidi.de%40gmail.com-red?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-alireza.jamshidi.de%40gmail.com-red?style=flat\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/AlirezaJamshididashtaki](https://github.com/AlirezaJamshididashtaki)">     \<img src="[https://img.shields.io/badge/GitHub-AlirezaJamshididashtaki-181717?style=flat&logo=github](https://img.shields.io/badge/GitHub-AlirezaJamshididashtaki-181717?style=flat\&logo=github)" />   \</a> \</p>
 
----
+\<br />
 
-⭐ Thanks for visiting my profile!
+⭐️ Thanks for visiting my profile!
