@@ -30,6 +30,7 @@ I enjoy turning ideas into clean, functional, and visually appealing websites. I
 ### 📫 Connect With Me
 
 - GitHub: [@AlirezaJamshididashtaki](https://github.com/AlirezaJamshididashtaki)
+- Email: [alireza.jamshidi.de@gmail.com](mailto:alireza.jamshidi.de@gmail.com)
 
 ---
 
